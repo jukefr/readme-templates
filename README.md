@@ -1,8 +1,10 @@
-# [readme-templates](https://code.juke.fr/kay/readme-templates)
+# [readme-templates](https://codeberg.org/juke/readme-templates)
 templates used with readme-manager for my readmes
-These are my templates used for generating readmes with [readme-manager](https://code.juke.fr/kay/readme-manager).
+
+These are my templates used for generating readmes with [readme-manager](https://codeberg.org/juke/readme-manager).
 
 The only files that really matter in here are:
+
 - README.template.md: the base used for rendering
 - HEADER.template.md
 - FOOTER.template.md
@@ -13,7 +15,7 @@ The only files that really matter in here are:
 To clone the repository locally:
 
 ```bash
-$ git clone https://code.juke.fr/kay/readme-templates.git
+$ git clone https://codeberg.org/juke/readme-templates.git
 ```
 
 ## Contributing
